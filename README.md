@@ -1,39 +1,30 @@
-# Chip Design
+# Zero to ASIC: Chip Design Journey
 
-My practice code as I learn chip design: C++ programming fundamentals first, then Verilog and FPGA. Coursework is from the NYU Tandon BASICS program.
+Tracking my progress from computer science and discrete mathematics fundamentals to designing a custom ASIC and submitting it to silicon via Tiny Tapeout.
 
-Every time I push code, GitHub automatically compiles and runs every C++ program here. Check the **Actions** tab: ✅ means everything built and ran.
+## Roadmap & Current Progress
 
-## Part 1: Programming fundamentals (C++)
+### Phase 1: Discrete Mathematics & Logic Foundations
+- [x] Propositional Logic, Truth Tables & De Morgan's Laws
+- [x] Set Theory, Relations, and Graphs
+- [x] Counting & Probability
 
-| Folder | Topic | Status |
-|---|---|---|
-| `01-hello-world` | First program | ✅ |
-| `02-number-systems` | Converting decimal to binary | ✅ |
-|  | Data types and expressions | ⬜ |
-|  | Branching (if / else) | ✅ |
-|  | Loops | ⬜ |
-|  | Functions | ⬜ |
-|  | Arrays and strings | ⬜ |
-| `08-vectors` | Vectors | ✅ |
+### Phase 2: C++ Fundamentals (In Progress)
+Working through the Codecademy C++ curriculum alongside core CS Bridge concepts:
+- [x] Hello World
+- [x] Variables & Arithmetic
+- [x] Conditionals & Logic
+- [x] Loops
+- [x] Loops Challenge Project
+- [x] Vectors
+- [ ] Functions
+- [ ] Classes, Pointers & Hardware Modeling
 
-## Part 2: Chip design (Verilog)
+### Phase 3: Digital Design & Verification (Upcoming)
+- [ ] MOSFETs & SkyWater130 Standard Cells
+- [ ] Verilog RTL (Combinational, Sequential, FSMs)
+- [ ] Simulation & Testbenches
 
-Coming in the second half of the course: logic gates, Verilog, testing, FPGA prototyping, and a capstone chip design.
-
----
-
-## Adding a new program
-
-1. Make a new folder, numbered in order, like `03-data-types`.
-2. Put your `.cpp` file inside. Each program needs its own `main()`.
-3. Commit, and GitHub builds and runs it automatically.
-
-Use dashes instead of spaces in file and folder names.
-
-## Run a program on your own computer
-
-```
-g++ -std=c++17 -Wall -o program 02-number-systems/to_binary.cpp
-./program
-```
+### Phase 4: Open-Source ASIC Flow & Tapeout (Upcoming)
+- [ ] RTL-to-GDSII Flow (OpenLane / LibreLane)
+- [ ] Tiny Tapeout Submission
