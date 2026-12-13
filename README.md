@@ -1,16 +1,10 @@
-# Zero to ASIC: Chip Design Journey
+# C++ Fundamentals
 
-Tracking my progress from computer science and discrete mathematics fundamentals to designing a custom ASIC and submitting it to silicon via Tiny Tapeout.
+A workspace tracking my C++ learning journey, coursework exercises, and practice projects. This repository builds the core programming foundation for my hardware verification and silicon design work
 
-## Roadmap & Current Progress
+## Curriculum Progress
 
-### Phase 1: Discrete Mathematics & Logic Foundations
-- [x] Propositional Logic, Truth Tables & De Morgan's Laws
-- [x] Set Theory, Relations, and Graphs
-- [x] Counting & Probability
-
-### Phase 2: C++ Fundamentals (In Progress)
-Working through the Codecademy C++ curriculum alongside core CS Bridge concepts:
+### Core C++ (Codecademy & CS Bridge)
 - [x] Hello World
 - [x] Variables & Arithmetic
 - [x] Conditionals & Logic
@@ -18,13 +12,17 @@ Working through the Codecademy C++ curriculum alongside core CS Bridge concepts:
 - [x] Loops Challenge Project
 - [x] Vectors
 - [ ] Functions
-- [ ] Classes, Pointers & Hardware Modeling
+- [ ] Classes, Objects & Abstract Data Types (ADTs)
+- [ ] Pointers & Dynamic Memory
+- [ ] Separate Compilation & Namespaces
+- [ ] Standard Template Library (STL)
 
-### Phase 3: Digital Design & Verification (Upcoming)
-- [ ] MOSFETs & SkyWater130 Standard Cells
-- [ ] Verilog RTL (Combinational, Sequential, FSMs)
-- [ ] Simulation & Testbenches
+## Repository Structure
 
-### Phase 4: Open-Source ASIC Flow & Tapeout (Upcoming)
-- [ ] RTL-to-GDSII Flow (OpenLane / LibreLane)
-- [ ] Tiny Tapeout Submission
+cpp-fundamentals/
+├── 01-basics/              # Hello World, variables, arithmetic
+├── 02-conditionals/        # Branching and Boolean logic
+├── 03-loops/               # Loops and Loops Challenge Project
+├── 04-vectors/             # Dynamic collections and loop logic
+├── 05-functions/           # Modular functions and top-down design
+└── 06-classes-and-stl/     # ADTs, separate compilation, and STL containers
